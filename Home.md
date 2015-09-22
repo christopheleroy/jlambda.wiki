@@ -1,10 +1,5 @@
-Welcome to the jlambda wiki!
+###Welcome to the jlambda wiki!
 
-Ok - how the heck do I use github wiki?
-Is it simple to show code ? 
-`{"message:" "You bet, silly bear!"}`
-And then what? Will it show really nicely?
+This wiki should provide information first to developers who are end users of jLambda; second to developers who would and to adapt it for their needs.
 
-I've used wiki in too many places to be sure I'll get to this one in less than a jiffy.
-
-So long...
+[jLambda Tutorial]
