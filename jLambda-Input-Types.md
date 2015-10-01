@@ -13,4 +13,5 @@ The difference between map and object is not all clear for jLambda, because jLam
 
 When we say that jLambda focuses on streams and streamset, we mean that most operators are stream oriented. They defined an action that is best understood at the object level, but the action is actual on the stream of objects.
 
-Example: ``` {"pluck":"age"} ``` is an operation that transforms a stream of objects into a stream of numbers, each number taken from the property "age" from these objects.
+Example: ``` {"pluck":"age"} ``` is an operation that transforms a stream of objects into a stream of numbers, each number taken from the property "age" from these objects. But typically, if your input data is an object, it will extract the property from that object and your output will be scalar.
+If you want to apply the _pluck_ operation to each stream of your stream set, you can use the _map_ operator: ``` {"map": {"pluck": "age"} } ``` etc.
