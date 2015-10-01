@@ -70,4 +70,28 @@ with program {"f":"paste", "sep":"@"}
 output will be : ["abra@cada@bra", "ope@n ses@ame", "under@rsto@od!"]
 ```
 
+f-paste is also equipped with a way to enrich your objects with concatenated operations, with the _apply_ attributes.
+in ```{"f":"paste", "sep":"-", "apply": {"birthDay": ["bdDay", "bdMonth", "bdYear"], 
+                                         "graduationDay": ["grDay", "grMonth", "grYear"],
+                                         "telephone": ["area", "phone"] }```
+the properties bdDay, bdMonth, bdYear will be joined to make the birthDay, the grDay, grMonth and grYear will be joined to make the graduationDay and the area and phone will be joined to make a telephone number.
+```javascript
+input:
+[ {"name":"Bob", "bDay": 1, "bMonth": "Feb", "bdYear": 1949, "grDay":10, "grMonth":"Mar", "grYear": 1981,
+                 "area": 952, "phone":3128991 },
+{"name":"Bill", "bDay": 21, "bMonth": "Aug", "bdYear": 1979, "grDay":12, "grMonth":"Mar", "grYear": 1981,
+                 "area": 617, "phone":9129112 } ]
+
+ouput:
+[ {"name":"Bob", "bDay": 1, "bMonth": "Feb", "bdYear": 1949, "grDay":10, "grMonth":"Mar", "grYear": 1981,
+                 "area": 952, "phone":3128991,
+                 "birthDay": "1-Feb-1949", "graduationDay":"10-Mar-1981",
+                 "telephone": "952-3128991" },
+{"name":"Bill", "bDay": 21, "bMonth": "Aug", "bdYear": 1979, "grDay":12, "grMonth":"Mar", "grYear": 1981,
+                 "area": 617, "phone":9129112,
+                 "birthDay":"21-Aug-1979", "graduationDay":"12-Mar-1981",
+                 "telephone":"617-9129112" } ]
+```
+
+
 
