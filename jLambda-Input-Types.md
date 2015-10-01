@@ -1,6 +1,6 @@
-jLambda is ~stream oriented~, but what does this mean?
+jLambda is _stream oriented_, but what does this mean?
 
-jLambda aims at processing large sets of data from disparate webservices. The basic idea is that you query a webservice to be informed by a long list of objects. A list of objects is ~a stream~.
+jLambda aims at processing large sets of data from disparate webservices. The basic idea is that you query a webservice to be informed by a long list of objects. A list of objects is _a stream_.
 
 The basic input types for jLambda expressions are:
 * stream: array of objects (e.g the list of books borrowed by a patron) or array of numbers  or array of strings
