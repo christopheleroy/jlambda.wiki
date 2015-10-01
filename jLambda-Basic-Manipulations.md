@@ -9,7 +9,7 @@ But also, pluck can be used to grab properties of objects within an object, or r
 input: [ {"age":30, "name":"Tom"}, {"age":40, "name":"Bob", "lbs":199}, {"age":25, "name":"Alice"} ]
 program: {"pluck":"age"}
 output: [30,40,25]
-'
+
 other program: {"pluck": {"Age": "age", "User":"name"}}
 other output: [ {"Age":30, "User":"Tom"}, {"Age":40, "User": "Bob"}, {"Age":25, "User":"Alice"} ]
 ```
