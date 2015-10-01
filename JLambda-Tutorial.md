@@ -1,7 +1,5 @@
 Menu:
 
-[[jLambda Input Types]]
-
-[[jLambda Basic Manipulations]]
-
-[[Boxing, Mapping, Spreading and Unwrapping]]
+1. [[jLambda Input Types]]
+1. [[jLambda Basic Manipulations]]
+1. [[Boxing, Mapping, Spreading and Unwrapping]]
