@@ -44,8 +44,8 @@ is the same as :
 {"pluck":[], "pick":["abc", "def", "xyz"]}
 
 for input :
-[ {"abc":1, "def":2, "rst:3, "qwe": 7, "xyz":10},
-  {"abc":9, "def": 3, "rst":5, "qwe": 1, "xyz":3.14} ]
+[ {"abc":1, "def":2, "rst":3, "qwe": 7, "xyz":10},
+  {"abc":9, "def":3, "rst":5, "qwe": 1, "xyz":3.14} ]
 you'd get the output:
 [ {"abc":1, "def":2, "xyz":10}, {"abc":9, "def":3, "xyz": 3.14} ]
 ```
