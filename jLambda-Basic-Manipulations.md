@@ -1,3 +1,5 @@
+[Previously: [[jLambda Input Types]] ]
+
 This page explains a few basic operators of jLambda, or those you'd expect to use first in your exploration of jLambda.
 
 ## Pluck: grab properties from your objects
