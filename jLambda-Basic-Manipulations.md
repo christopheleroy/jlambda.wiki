@@ -111,5 +111,15 @@ will have the below output:
 {"name":"Bill", "birthDay":"21-Aug-1979", "telephone":"617-9129112" } ]
 ```
 
+## f-regexp: pattern matching, replacing
+
+The f-regexp operator gives you access to the powerful wizardry of regular expressions.
+You can either use them in a _test context_ (for example, with operator _grep_) or you can effect the replacement on the object passed the input stream.
+
+```{"f":"regexp", "match":"puny"}``` will match elements of a stream of strings, and match to the 'puny' string.
+```{"f":"regexp", "match":"puny", "from":"size"}``` will match elements of a stream of objects, and match to the 'puny' string of the 'size' property (note that this is a partial match).
+```{"f":"regexp", "match":"^puny$", "replace":"BIG", "from":"size"}``` will match elements of a stream of objects and replace the size property with value BIG when its value is the exact match 'puny'. 
+```{"f":"regexp", "match":"^(\d)-", replace:"0$1-", "fields": ["birthDay", "graduationDay"]}``` will effect the ```s/^(\d)-/0$1-/``` regexp replacement on several fields: the birthDay and the graduationDay (this is padding the days with a zero for those that have a single digit for the day).
+
 
 
