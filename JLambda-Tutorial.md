@@ -1,3 +1,5 @@
-OK - now you've seen how great it is.
+Menu:
 
-What can you do with it, without getting hurt...
+[jLambda Input Types]
+[jLambda Basic Manipulations
+[Boxing, Mapping, Spreading and Unwrapping]
