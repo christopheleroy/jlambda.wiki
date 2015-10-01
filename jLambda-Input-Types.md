@@ -13,4 +13,4 @@ The difference between map and object is not all clear for jLambda, because jLam
 
 When we say that jLambda focuses on streams and streamset, we mean that most operators are stream oriented. They defined an action that is best understood at the object level, but the action is actual on the stream of objects.
 
-Example: ```javascript {"pluck":"age"} ``` is an operation that transforms a stream of objects into a stream of numbers, each number taken from the property "age" from these objects.
+Example: ``` {"pluck":"age"} ``` is an operation that transforms a stream of objects into a stream of numbers, each number taken from the property "age" from these objects.
