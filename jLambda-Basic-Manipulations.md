@@ -46,11 +46,28 @@ is the same as :
 for input :
 [ {"abc":1, "def":2, "rst":3, "qwe": 7, "xyz":10},
   {"abc":9, "def":3, "rst":5, "qwe": 1, "xyz":3.14} ]
-you'd get the output:
+you would get the output:
 [ {"abc":1, "def":2, "xyz":10}, {"abc":9, "def":3, "xyz": 3.14} ]
 ```
 
-### Anonymous pluck
+# f-operations: id, paste and regexp
 
-you can pluck a single field and make it anonymous. 
+The f-class operators are a collection of simple operators that may be intuitive. They share some refinements, however not all that consistently and we won't see those refinements at first. 
+but for now, let's consider three f-operations
+
+## Identity: f-id
+The ```{"f":"id"}``` operation is an operation that returns its input. It does nothing really, although, when you see the refinements, you might appreciate it.
+
+## Joining strings together, concatenate with f-paste
+the f-paste operation takes a stream of string-arrays (or streamset) and joins the string-arrays into a single string, by a separator.
+
+```
+input: [ ["abra", "cada", "bra"], ["ope", "n ses", "ame"], ["unde", "rsto", "od!"]}
+program: {"f":"paste", "sep":""}
+output: ["abracadabra", "open sesame", "understood!"]
+
+with program {"f":"paste", "sep":"@"}
+output will be : ["abra@cada@bra", "ope@n ses@ame", "under@rsto@od!"]
+```
+
 
