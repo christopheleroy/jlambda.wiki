@@ -38,7 +38,7 @@ output:
 Pluck is a very common operation, but sometimes you just want to restrict the number of properties to be kept, but you don't want to rename them and you don't want to walk down the structure.
 You can use the "pick" form of pluck:
 
-```javacript
+```javascript
 {"pluck": {"abc":"abc", "def":"def", "xyz":"xyz"}}
 is the same as :
 {"pluck":[], "pick":["abc", "def", "xyz"]}
