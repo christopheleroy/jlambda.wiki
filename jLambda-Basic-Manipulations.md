@@ -49,6 +49,12 @@ for input :
 you would get the output:
 [ {"abc":1, "def":2, "xyz":10}, {"abc":9, "def":3, "xyz": 3.14} ]
 ```
+# Chains: composition
+
+The _chain_ operator is used to compose several jLambda expression, chaining one after the other.
+Ittakes an array of jLambda expressions and applies the list of expression one after the other, the output of a step being used as the input for the next step.
+
+We will see examples in the next section below.
 
 # f-operations: id, paste and regexp
 
@@ -77,20 +83,32 @@ in ```{"f":"paste", "sep":"-", "apply": {"birthDay": ["bdDay", "bdMonth", "bdYea
 the properties bdDay, bdMonth, bdYear will be joined to make the birthDay, the grDay, grMonth and grYear will be joined to make the graduationDay and the area and phone will be joined to make a telephone number.
 ```javascript
 input:
-[ {"name":"Bob", "bDay": 1, "bMonth": "Feb", "bdYear": 1949, "grDay":10, "grMonth":"Mar", "grYear": 1981,
+[ {"name":"Bob", "bDay": 1, "bdMonth": "Feb", "bdYear": 1949, "grDay":10, "grMonth":"Mar", "grYear": 1981,
                  "area": 952, "phone":3128991 },
-{"name":"Bill", "bDay": 21, "bMonth": "Aug", "bdYear": 1979, "grDay":12, "grMonth":"Mar", "grYear": 1981,
+{"name":"Bill", "bDay": 21, "bdMonth": "Aug", "bdYear": 1979, "grDay":12, "grMonth":"Mar", "grYear": 1981,
                  "area": 617, "phone":9129112 } ]
 
-ouput:
-[ {"name":"Bob", "bDay": 1, "bMonth": "Feb", "bdYear": 1949, "grDay":10, "grMonth":"Mar", "grYear": 1981,
+output:
+[ {"name":"Bob", "bDay": 1, "bdMonth": "Feb", "bdYear": 1949, "grDay":10, "grMonth":"Mar", "grYear": 1981,
                  "area": 952, "phone":3128991,
                  "birthDay": "1-Feb-1949", "graduationDay":"10-Mar-1981",
                  "telephone": "952-3128991" },
-{"name":"Bill", "bDay": 21, "bMonth": "Aug", "bdYear": 1979, "grDay":12, "grMonth":"Mar", "grYear": 1981,
+{"name":"Bill", "bDay": 21, "bdMonth": "Aug", "bdYear": 1979, "grDay":12, "grMonth":"Mar", "grYear": 1981,
                  "area": 617, "phone":9129112,
                  "birthDay":"21-Aug-1979", "graduationDay":"12-Mar-1981",
                  "telephone":"617-9129112" } ]
+
+Now, for an example for chain. The same input with the below program:
+{"chain": [
+  {"f":"paste", "sep":"-", "apply": {"birthDay": ["bdDay", "bdMonth", "bdYear"], 
+                                         "graduationDay": ["grDay", "grMonth", "grYear"],
+                                         "telephone": ["area", "phone"] },
+  {"pluck":[], "pick":["name","birthDay", "telephone"}
+]}
+
+will have the below output:
+[ {"name":"Bob", "birthDay": "1-Feb-1949", "telephone": "952-3128991" },
+{"name":"Bill", "birthDay":"21-Aug-1979", "telephone":"617-9129112" } ]
 ```
 
 
