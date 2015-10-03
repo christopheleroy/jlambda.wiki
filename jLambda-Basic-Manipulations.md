@@ -18,6 +18,8 @@ other output: [ {"Age":30, "User":"Tom"}, {"Age":40, "User": "Bob"},
                  {"Age":25, "User":"Alice"} ]
 ```
 
+See Also: [p009-pluck test case](../blob/master/tests/jlsh-test/p009-pluck.json) and [p010-pluck-plus test case](blob/master/tests/jlsh-test/p010-pluck-plus.json)
+
 ### Pluck to walk
 
 For more complex structure, you can use pluck to navigate and grab properties deep in the structure.
@@ -122,6 +124,5 @@ You can either use them in a _test context_ (for example, with operator _grep_) 
 ```{"f":"regexp", "match":"puny", "from":"size"}``` will match elements of a stream of objects, and match to the 'puny' string of the 'size' property (note that this is a partial match).
 ```{"f":"regexp", "match":"^puny$", "replace":"BIG", "from":"size"}``` will match elements of a stream of objects and replace the size property with value BIG when its value is the exact match 'puny'. 
 ```{"f":"regexp", "match":"^(\d)-", replace:"0$1-", "fields": ["birthDay", "graduationDay"]}``` will effect the ```s/^(\d)-/0$1-/``` regexp replacement on several fields: the birthDay and the graduationDay (this is padding the days with a zero for those that have a single digit for the day).
-
 
 
