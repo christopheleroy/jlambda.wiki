@@ -37,6 +37,7 @@ output:
  [ {"user":"Tom", "title":"President", "salary": 76011}, 
    {"user":"Bob", "title": "Janitor", "salary": 16011 } ]
 ```
+See also [the adapt section of p020 test case ](../blob/master/tests/jlsh-test/p020-async-earthquakes-adapt.json)
 
 ### Pluck to pick
 Pluck is a very common operation, but sometimes you just want to restrict the number of properties to be kept, but you don't want to rename them and you don't want to walk down the structure.
@@ -53,6 +54,8 @@ for input :
 you would get the output:
 [ {"abc":1, "def":2, "xyz":10}, {"abc":9, "def":3, "xyz": 3.14} ]
 ```
+
+See also the [p026-pluck-pick test case](blob/master/tests/jlsh-test/p026-pluck-pick.json) 
 # Chains: composition
 
 The _chain_ operator is used to compose several jLambda expression, chaining one after the other.
