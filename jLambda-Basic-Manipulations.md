@@ -61,7 +61,7 @@ See also the [p026-pluck-pick test case](blob/master/tests/jlsh-test/p026-pluck-
 The _chain_ operator is used to compose several jLambda expression, chaining one after the other.
 Ittakes an array of jLambda expressions and applies the list of expression one after the other, the output of a step being used as the input for the next step.
 
-We will see examples in the next section below.
+We will see examples in the next section below, but see also [p008-chain test case](../blob/master/tests/jlsh-test/p008-chain.json), and the [p003-square test case](../blob/master/tests/jlsh-test/p002-square.json)
 
 # f-operations: id, paste and regexp
 
